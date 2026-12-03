@@ -979,9 +979,11 @@
  8457 Batched KZG Point Evaluation via EIP-2537 
  8476 Permanent EOA Delegation Opt-Out 
  8477 Recent Block Bound Delegation Authorizations 
+ 8483 Post-Quantum Material Registration 
  8488 Versioned Opcodes for Gas Repricing 
  8491 LUCID Key Publisher Priority Lists 
  8496 Code Reads in Block-Level Access Lists 
  8502 Dynamic individual consolidation incentive 
  8512 eth/74 - Dependency Proof Exchange 
  8526 SSZ Keccak Merkleization 
+ 8530 Post-Quantum Consensus Signatures 
