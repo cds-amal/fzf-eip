@@ -966,7 +966,7 @@
  8397 Frame Authenticator Signatures 
  8408 eth/73 - Indexed Cell Requests 
  8411 Fast Execution Payload Broadcast 
- 8425 Quantum Freeze and Account Recovery 
+ 8425 secp256k1 Retirement and Account Recovery 
  8430 AA Transaction Type 
  8433 Retire 0x00 Validators 
  8435 Last-Written Block in PBT Leaves 
