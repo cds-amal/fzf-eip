@@ -197,7 +197,7 @@
  1921 ERC Moved --- //github.com/ethereum/ercs/blob/master/ERCS/erc-1921.md 
  1922 ERC Moved --- //github.com/ethereum/ercs/blob/master/ERCS/erc-1922.md 
  1923 ERC Moved --- //github.com/ethereum/ercs/blob/master/ERCS/erc-1923.md 
- 1930 CALLs with strict gas semantic. Revert if not enough gas available. 
+ 1930 Gas-Guaranteed CALL Variants 
  1948 ERC Moved --- //github.com/ethereum/ercs/blob/master/ERCS/erc-1948.md 
  1959 New Opcode to check if a chainID is part of the history of chainIDs 
  1962 EC arithmetic and pairings with runtime definitions 
@@ -988,3 +988,4 @@
  8512 eth/74 - Dependency Proof Exchange 
  8526 SSZ Keccak Merkleization 
  8530 Post-Quantum Consensus Signatures 
+ 8558 Post-Quantum Orbit Consensus 
