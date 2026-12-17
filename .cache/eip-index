@@ -988,4 +988,8 @@
  8512 eth/74 - Dependency Proof Exchange 
  8526 SSZ Keccak Merkleization 
  8530 Post-Quantum Consensus Signatures 
+ 8538 Precompiles for SLH-DSA Verification 
  8558 Post-Quantum Orbit Consensus 
+ 8559 leanXMSS Signing Protection Interchange 
+ 8560 Limit Attester Slashing Size 
+ 8561 Raise Maximum Effective Balance to 8192 ETH 
