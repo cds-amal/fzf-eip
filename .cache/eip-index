@@ -597,7 +597,7 @@
  6466 SSZ receipts 
  6475 SSZ Optional 
  6492 ERC Moved --- //github.com/ethereum/ercs/blob/master/ERCS/erc-6492.md 
- 6493 SSZ transaction signature scheme 
+ 6493 SSZ signature scheme 
  6506 ERC Moved --- //github.com/ethereum/ercs/blob/master/ERCS/erc-6506.md 
  6538 ERC Moved --- //github.com/ethereum/ercs/blob/master/ERCS/erc-6538.md 
  6551 ERC Moved --- //github.com/ethereum/ercs/blob/master/ERCS/erc-6551.md 
@@ -986,10 +986,11 @@
  8496 Code Reads in Block-Level Access Lists 
  8502 Dynamic individual consolidation incentive 
  8512 eth/74 - Dependency Proof Exchange 
- 8526 SSZ Keccak Merkleization 
+ 8526 SSZ SHAKE256/320 Merkleization 
  8530 Post-Quantum Consensus Signatures 
  8538 Precompiles for SLH-DSA Verification 
  8558 Post-Quantum Orbit Consensus 
  8559 leanXMSS Signing Protection Interchange 
- 8560 Limit Attester Slashing Size 
+ 8560 Temporarily Disable Attester Slashings 
  8561 Raise Maximum Effective Balance to 8192 ETH 
+ 8565 VOUCH Instruction for ecRecover 
