@@ -995,3 +995,8 @@
  8561 Raise Maximum Effective Balance to 8192 ETH 
  8565 VOUCH Instruction for ecRecover 
  8571 Minimal Ethereum Keystore 
+ 8576 PQ Light Client Verification 
+ 8581 Post-Quantum Validator Key Rotation 
+ 8585 Codeless Post-Quantum EOAs 
+ 8586 Application Code for Keyed Accounts 
+ 8588 Disable Post-Quantum Material Registration 
